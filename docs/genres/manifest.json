@@ -1,6 +1,6 @@
 {
  "id": "com.digok.nuvio.catalog.genres",
- "version": "1.20261130.0901",
+ "version": "1.20261207.0900",
  "name": "Rodrigo's Catalog: Genres",
  "description": "Trending, all-time greats by genre and decade, Oscar winners, Marvel, anime, Brazilian cinema, finance and medical dramas. Metadata only (IMDb, Cinemeta, Wikidata).",
  "resources": [
